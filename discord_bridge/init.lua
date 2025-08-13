@@ -1,4 +1,4 @@
-local discord_webhook = "https://discord.com/api/webhooks/1404884093543383080/XxkhuREj0tKfLancUg1ow_0GmOP_rAUfwgNmKBhDgmzFvE0g9hJMlMlD5PIy0zxSY2Cz" -- Replace with your actual webhook URL
+local discord_webhook = "" -- Replace with your actual webhook URL
 local discord_prefix = "[DISCORD] "
 local http = minetest.request_http_api() -- Get HTTP API early
 
