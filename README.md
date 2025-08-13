@@ -1,0 +1,2 @@
+# DicordRelaySImplified
+ THE EASIEST DICORD RELAY TO SETUP!!!!
